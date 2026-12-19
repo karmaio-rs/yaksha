@@ -1,0 +1,30 @@
+[package]
+name = "yaksha"
+description = "An HTTP client for the karmaio runtime"
+repository.workspace = true
+documentation = "https://docs.rs/yaksha"
+readme = "README.md"
+authors.workspace = true
+license.workspace = true
+
+version.workspace = true
+
+include = ["LICENSE-APACHE", "LICENSE-MIT", "README.md", "src/**/*"]
+
+categories = ["web-programming::http-client", "asynchronous", "network-programming"]
+keywords = ["http", "client", "karmaio", "async"]
+
+rust-version.workspace = true
+edition.workspace = true
+
+[features]
+default = []
+
+[dependencies]
+
+[lints]
+workspace = true
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
